@@ -27,6 +27,8 @@ welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke stu
 - Hij kan geen polyfoon geluid produceren, geen juiste speakers.
 - Hij kan niet voelen/emoties, want robot
 - Hij kan niet zijn wielen kantelen, wielen zitten vast.
+- Hij kan geen zijwaartse bewegingen maken, wielen zitten vast.
+
 
 
 

@@ -41,4 +41,4 @@ De Q-Edison herkent de kleur blauw.
 De Q-Edison herkent de kleur zwart niet.
 
 Conclusie:
-Bij de kleuren (roze, oranje, groen, geel, blauw) ontwijkt hij het object, bij zwart rijdt hij er tegen aan.
+Bij de kleuren (roze, oranje, groen, geel, blauw) ontwijkt hij het object, bij zwart rijdt hij er tegen aan. 

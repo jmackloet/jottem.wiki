@@ -15,3 +15,22 @@ Rijden
 geluid
 
 Je kan programmeren via software die te downloaden is op de website
+
+
+welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
+...
+
+- Hij kan niet vliegen, hij geen vleugels/propeller etc heeft.
+- Hij kan niet varen, niet waterproof.
+- Hij herkent geen kleuren, geen kleuren sensor.
+- Hij rijdt niet over dunne lijnen, herkent hij niet.
+- Hij kan geen polyfoon geluid produceren, geen juiste speakers.
+- Hij kan niet voelen/emoties, want robot
+- Hij kan niet zijn wielen kantelen, wielen zitten vast.
+
+
+
+
+
+
+ 

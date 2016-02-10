@@ -8,4 +8,4 @@ Yorick Dekker
 Blog:
 
 Dennis Bellel
-Blog:
+Blog:http://0821035d.blog.com

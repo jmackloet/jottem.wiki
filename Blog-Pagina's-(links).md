@@ -5,7 +5,7 @@ Jorg Mackloet - 0834282
 Blog: http://jmackloet.nl/blog
 
 Yorick Dekker
-Blog:
+Blog: http://yorickdekker.nl/blog/ubipsych/
 
 Dennis Bellel
 Blog:http://0821035d.blog.com

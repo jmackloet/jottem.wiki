@@ -28,11 +28,4 @@ welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke stu
 - Hij kan niet voelen/emoties, want robot
 - Hij kan niet zijn wielen kantelen, wielen zitten vast.
 - Hij kan geen zijwaartse bewegingen maken, wielen zitten vast.
-
-
-
-
-
-
-
  

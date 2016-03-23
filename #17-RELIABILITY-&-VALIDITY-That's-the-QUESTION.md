@@ -1,10 +1,6 @@
 # Opdracht
 
-Bestudeer deze videos:
-
-* Improving Measurement Reliability
-* Levels of Measurement
-
+* Bestudeer deze videos: Improving Measurement Reliability & Levels of Measurement
 * Breng de volgende begrippen visueel in kaart: 
 * Betrouwbaarheid / Validiteit / Reproduceerbaarheid / Meetschalen / Kwalitatieve variabelen: Nominale schaal vs. Ordinale schaal / Kwantitatieve variabelen: Intervalschaal vs. Ratioschaal
 * Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de basis elementen zijn van een gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data?

@@ -23,6 +23,7 @@ Eerst hebben we per teamlid rond de 20 problematische overgangen bedacht;
 * Thuis - Werk
 * Koud huis - Warm huis
 
+
 * Slapen —> Wakker
 * Honger —> Geen honger
 * Stil —> Muziek
@@ -45,6 +46,7 @@ Eerst hebben we per teamlid rond de 20 problematische overgangen bedacht;
 * verlegen —> stoer
 * geen iPad —> wel een ipad
 
+
 * Wakker worden > Wakker zijn
 * Honger > Volle maag
 * Kater > Geen kater
@@ -65,6 +67,7 @@ Eerst hebben we per teamlid rond de 20 problematische overgangen bedacht;
 * Geen koffie > wel koffie
 * Geen pen > naar pen hebben
 * Dennis > Marilyn
+
 
 * Niet slapen - Wel slapen
 * Geen brood belegt - Wel brood belegt
@@ -121,6 +124,7 @@ Daarbij hebben we de volgende vragen aan de doelgroep voor bedacht;
 * Ga je vaak naar het volgende nummer?
 * Heb je wel eens geen zin in muziek? Wanneer dan?
 
+
 * Op welke momenten van de dag luister je het meest naar muziek?
 * Naar welk genre luister je het meest?
 * Leer je graag met muziek?
@@ -141,6 +145,7 @@ Daarbij hebben we de volgende vragen aan de doelgroep voor bedacht;
 * Stel dat je leven een film zou zijn, wat is dan de soundtrack?
 * Heeft muziek invloed op jouw stemming?
 * Skip je veel nummers?
+
 
 * Welke genres luister je allemaal?
 * Met welke output luister je muziek?

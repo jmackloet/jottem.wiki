@@ -1,1 +1,15 @@
-De Q-Edison heeft een simpel interface waarmee je relatief simpele opdrachten kan programmeren. De Arduino doet alles via code en werkt niet echt met een interface. De Arduino code kan ook een stuk uitgebreider zijn en je hebt veel meer optie qua sensoren etc.
+# Opdracht
+
+* Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.
+* laat bij beiden de LED snel knipperen
+* laat bij beiden de LED een morse-code bericht uitzenden
+ 
+Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing
+ 
+Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
+
+Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
+
+# Definition of Done
+
+* code voor het knipperen van de LED in de Arduino, met commentaar

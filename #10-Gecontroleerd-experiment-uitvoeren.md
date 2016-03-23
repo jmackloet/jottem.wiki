@@ -8,6 +8,7 @@ breng de volgende begrippen visueel in kaart:
 * independant variable
 * dependant variable
 * constant variable
+
 Voer een gecontroleerd experiment uit, waarin deze begrippen logisch en nuttig terugkomen.
 
 # Definition of Done

@@ -1,0 +1,1 @@
+De Q-Edison heeft een simpel interface waarmee je relatief simpele opdrachten kan programmeren. De Arduino doet alles via code en werkt niet echt met een interface. De Arduino code kan ook een stuk uitgebreider zijn en je hebt veel meer optie qua sensoren etc.

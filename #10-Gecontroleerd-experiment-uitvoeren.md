@@ -9,8 +9,5 @@ breng de volgende begrippen visueel in kaart:
 * dependant variable
 * constant variable
 
-Voer een gecontroleerd experiment uit, waarin deze begrippen logisch en nuttig terugkomen.
-
-# Definition of Done
-
-* team: een video, op youtube, vimeo of ..., vindbaar gemaakt op de team wiki
+Het gecontroleerd experiment:
+https://www.youtube.com/watch?v=4_FBmsUWc6M

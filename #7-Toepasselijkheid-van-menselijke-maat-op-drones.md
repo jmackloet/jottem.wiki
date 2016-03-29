@@ -17,6 +17,8 @@ Bij deze aspecten is de menselijke maat niet van toepassing op drones;
 * Perceptie
 * Besef
 * Genot
+* Gewaarwording
+* Perceptie
 
 Bij deze aspecten is de menselijke maat wel van toepassing op drones;
 
@@ -31,5 +33,6 @@ Bij deze aspecten is de menselijke maat wel van toepassing op drones;
 * Gedrag
 * Reactievermogen
 * Sensorische input
+* Meten
 
 We gaan op zintuigen inspelen, specifiek horen, omdat ons proces (geen muziek, naar wel muziek) aangesproken moet gaan worden met geluid.

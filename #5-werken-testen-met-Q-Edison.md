@@ -1,6 +1,5 @@
-Wat kan hij zoal? 
-+
 Inputs:
+
 2 infraroodlampen --> obstakels detecteren
 infrarood ontvang module --> mogelijkheid tot het aanleren van commando's van afstandbedieningen.
 Rode Led onderop --> lijnen volgen, bardcodes lezen

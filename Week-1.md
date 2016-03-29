@@ -45,25 +45,25 @@ Je test, kijkt, meet en rapporteert beiden test onderwerpen op het moment van de
 
 Nadat alle testen gedaan zijn ga je de resultaten van de test vergelijken, en met die vergelijkingen kan je conclusies trekken welke methodes beter zijn dan andere. Ook kan je met deze resultaten een nieuwe test methode creëren en nog meer gaan testen.
 
-Gecontroleerd experimenteren
+## Gecontroleerd experimenteren
 
 De fases van een gecontroleerde test:
 
-een vraag stellen
-Onderzoek doen
-hypothese stellen
-hypothese testen
-data analyseren
-conclusies trekken en bevindingen delen
+* een vraag stellen
+* Onderzoek doen
+* hypothese stellen
+* hypothese testen
+* data analyseren
+* conclusies trekken en bevindingen delen
 
 Een gecontroleerd experiment is een experiment waarin alle variabelen constant gehouden worden op één na. Dit wordt ook een “fair test” genoemd.
 
 
 Soorten variabelen
 
-Independent variable <— De oozaak (Wat ga ik opzettelijk veranderden?)
-Dependent variable <— Het effect (Wat gaat er reageren op de verandering?)
-Control variable <— Constante (Welke andere variabelen kunnen van effect zijn op de uitkomst?)
+* Independent variable <— De oozaak (Wat ga ik opzettelijk veranderden?)
+* Dependent variable <— Het effect (Wat gaat er reageren op de verandering?)
+* Control variable <— Constante (Welke andere variabelen kunnen van effect zijn op de uitkomst?)
 
 Video experiment: https://www.youtube.com/watch?v=4_FBmsUWc6M
 

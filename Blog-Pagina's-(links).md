@@ -1,5 +1,5 @@
 Marilyn Wijnands - 0882233
-Blog: m0882233.blog.com
+Blog: http://m0882233.blog.com < server down, bezig met nieuwe
 
 Jorg Mackloet - 0834282
 Blog: http://jmackloet.nl/blog

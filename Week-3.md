@@ -111,12 +111,12 @@ Elke student extrapoleert één product naar ten minste twee versies in de toeko
 
 **Ladder**
 
-Augmentation – De wearable verzameld de data en leert hiervan.
+Augmentation – De wearable verzameld continue de data en leert hiervan. Zo meet hij bijvoorbeeld de verandering die optreed nadat hij bepaalde muziek op zet en analyseert hij of het effect gewenst is of niet. Hierdoor leert het apparaat je steeds beter kennen en kan hij met betere suggesties komen naarmate de tijd vordert. 
 
-Personalization – De wearable herkent de emotie van de gebruiker.
+Personalization – De wearable herkent de gemoedstoestand van de gebruiker en past de muziek hierop aan. Dit is eigenlijk de basis van ons concept. We willen muziek persoonlijker maken dan het ooit was door alle bestaande algoritmes te combineren met nieuwe data, waardoor zich nieuwe patronen voordoen die de gebruiker van nog betere suggesties moet voorzien. 
 
-Socialization – De wearable is connected met spotify en andere social media.
+Socialization – De wearable is connected met spotify en andere social media. Hierdoor is het ook mogelijk je emotie muzikaal te syncen met dierbaren in je omgeving. Hierbij kun je je voorstellen dat wanneer twee vrienden bij elkaar in de buurt zijn de muziek wordt afgestemd op een gemene deler die aan de wensen van beide vrienden voldoet. 
 
-Gamification – Er is een leaderboard waar ..
+Gamification - Als extra toevoeging op ons concept willen we het mogelijk maken om location based music te hebben. Hier door wordt het mogelijk om bijvoorbeeld bij clubs, bars of andere belangrijke plaatsen bepaalde muziek te draaien. (denk bijvoorbeeld aan de artiest die op die dag op een bepaalde plek op treed, of historische muziek op plekken met een bepaalde historische waarde) Het game aspect zit ‘m er in dat je als gebruiker niet weet welke nummers waar spelen en je hier spelenderwijs achter moet komen.  
 
-Storyfication – Iedereen krijgt muziek aangepast naar haar/zijn emotie. Het verteld een muziekaalverhaal over de gebruiker.
+Storyfication – Iedereen krijgt muziek aangepast naar haar/zijn emotie. Uiteraard wordt de geschiedenis van gespeelde nummers opgeslagen waardoor de gebruiker op elk gewenst moment zijn persoonlijke soundtrack, een muzikaal verhaal als het ware, in kan zien. 

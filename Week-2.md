@@ -15,6 +15,29 @@ moeilijkheidsgraad in één, twee of drie sterren
 grenswaarden en nauwkeurigheid
 mogelijkheden binnen het concept
 
+Licht, om te zien of het overdag of avond is.
+⁃5,50 euro.
+⁃https://opencircuit.nl/Product/10810/TSL2561-Digitale-licht-sensor-module
+
+Beweging, om te zien of er iets gaande is in huis, of ben je aan het chillen?
+⁃3,50 euro.
+⁃https://opencircuit.nl/Product/10119/PIR-bewegings-detectie-module
+⁃Bereik: hoek van 120 graden, 7 meter.
+
+Geluid, is er veel rumoer? 
+⁃4,00 euro.
+⁃https://opencircuit.nl/Product/10249/Geluids-detectie-sensor-module
+⁃Bereik: Instelbaar
+
+Vingerafdruk, wie is er binnen welke voorkeuren heeft die persoon?
+⁃45,00 eur.
+⁃https://opencircuit.nl/Product/10558/Vingerafdruk-lezer-module
+
+Temperatuur, Is het warm? Is er behoefte aan zomerse muziek?
+⁃12,50 eur.
+⁃https://opencircuit.nl/Product/11140/GY906-Contactloze-temperatuur-sensor-module
+- Bereik: -70 tot 380°C.
+
 # Test
 
 ## Definition of Done: voldoende

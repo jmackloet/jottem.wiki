@@ -33,7 +33,7 @@ Muziek aan het luisteren > Kent alle nummers al > Kan geen nieuwe muziek vinden 
 
 
 
-Beschrijving van de test:
+**Beschrijving van de test:**
 We willen de mogelijke gebruikers gaan testen door ze te vragen hoe ze zich voelen en daarop muziek laten afspelen uit een door ons samengestelde muziek bibliotheek. We hopen zo te kunnen zien dat de gebruiker het fijn zou vinden als ze nieuwe muziek te horen krijgen die aansluit bij hun gemoedstoestand. 
 
 Dingen die fout kunnen gaan:

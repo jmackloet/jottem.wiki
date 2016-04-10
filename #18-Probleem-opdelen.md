@@ -21,6 +21,8 @@ Oplossing: De gebruiker gebruikt de wearable. Deze meet de gemoedstoestand en de
 
 
 **Student 2 Yorick:**
+Muziek aan het luisteren > Kent alle nummers al > Kan geen nieuwe muziek vinden > Wilt muziek hebben die aansluit op hoe je voelt > Apparaatje die automatisch muziek voor je opzet die dat doet.
+
 
 
 **Student 3 Jorg:**

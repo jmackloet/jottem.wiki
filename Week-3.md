@@ -15,6 +15,8 @@ wat is een alternatief, als je het niet aan de praat krijgt?
 
 > Wat we nodig hadden om de werking van de sensor te testen was de log die bij het de arduino software zit, waar de metingen van de sensor constant naar doorgestuurd werden. deze metingen hebben we vervolgens vertaald en doorgestuurd naar de output.
 
+[Klik hier om de sensor in actie te zien](https://www.youtube.com/watch?v=Si7ntyjbe3Y&feature=youtu.be)
+
 ## Definition of done: Goed
 
 Elke student beschrijft hoe de aansturing van één bestaand product kan werken en hoe het nuttig ingezet kan worden bij de test. Baseer de techniek op dit voorbeeld.

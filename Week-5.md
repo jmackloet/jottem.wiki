@@ -71,13 +71,5 @@ door het samenhangende idee "Enchanted Objects" zo compleet mogelijk toe te pass
 
 De "pivot" is een begrip uit Lean Startup. In grote lijnen betekent het dat je met je opgebouwde kennis en technologie een compleet nieuw concept opzet. Dit in het geval dat je concept niet blijkt te werken.
 
-Bedenk voor jullie concept een aantal mogelijke pivots. Rangschik ze op mogelijk succes. Ontdek in welk deel van jullie bestaande kennis, concept en technologie de grootste waarde ligt. Kun je die nog versterken?
-Handvatten voor het bedenken van pivots: de periodic table of enchantment of lijst van branches en beroepen
-
-Voorbeelden van pivots
-
-Pinterest, Twitter, Android, Groupon, Nokia
-14 famous pivots
-15 greatest tech pivots
-11 pivots
-door te bedenken hoe je dezelfde apparatuur en kennis op een andere manier kunt inzetten, ontdek je welke aspecten waardevol zijn. En dat kan jou weer helpen om voortaan bij het ontwerp (of resterende schoolwerk) te focussen op waardevolle producten
+Pivot:
+We kunnen ons concept van emotie naar muziek op veel verschillende dingen in de omgeving van de persoon toepassen. Zoals licht dat met de kleur en intensiteit meekleurt met je emotie, gordijnen die automatisch dicht gaan als je moe bent, de oven die automatisch aanspringt als je honger krijgt en natuurlijk de verwarming de de perfecte temperatuur voor jouw regelt op dat moment.

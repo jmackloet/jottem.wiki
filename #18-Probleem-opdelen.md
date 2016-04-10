@@ -27,7 +27,11 @@ Muziek aan het luisteren > Kent alle nummers al > Kan geen nieuwe muziek vinden 
 
 **Student 3 Jorg:**
 
+Beginsituatie: De gebruiker moet zich door een oerwoud van muziek spitten om de juiste muziek te vinden voor zijn stemming. Hierdoor is hij meer tijd kwijt in zijn smartphone, die hij net zo goed in de wereld om zich heen had kunnen besteden. 
 
+Doelsituatie: Muziek die zich op basis van allerlei data die hij leest over de gebruiker en de omgeving van de gebruiker, aanpast aan de sfeer en stemming van de gebruiker.
+
+Stroomdiagram: Gebruiker wordt wakker > wearable detecteert beweging en een kleine toename in de hartslag > Er wordt een rustig muziek je gespeeld op een zacht volume. > De gebruiker gaat uit bed en ontbijt maken > de wearable detecteert nog meer beweging en ziet dat er over een uur een afspraak staat in de agenda > de muziek wordt iets opgewekter en en neemt een klein beetje in volume toe. > De gebruiker gaat de deur uit > De wearable neemt veel beweging waar, ziet een verplaatsing in GPS-positie en leest het weer uit > Actieve vrolijke muziek wordt afgespeeld terwijl de gebruiker onderweg is. > Gebruiker komt aan op werk. > Wearable detecteert dit aan de GPS locatie > De muziek wordt wat monotoner en rustiger zodat de gebruiker goed zijn werk kan doen
 
 
 

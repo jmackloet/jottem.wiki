@@ -1,7 +1,72 @@
 # Prototype
 
+## Definition of done: voldoende
+
+Elke student gaat aan de slag om één (unieke) sensor te laten werken. Dit gaat naast het werk om een testbaar prototype te maken, om je concept te verbeteren. Handig zou zijn om deze werkende sensor te gebruiken in je test.
+
+In je verslag zet je:
+
+wat heb je nodig om de sensor te laten werken?
+hoe weet je dat je sensor werkt?
+beschrijf de technische eigenschappen van deze sensor
+wat is een alternatief, als je het niet aan de praat krijgt?
+
+## Definition of done: Goed
+
+Elke student beschrijft hoe de aansturing van één bestaand product kan werken en hoe het nuttig ingezet kan worden bij de test. Baseer de techniek op dit voorbeeld.
+
+Snuffel bij jezelf thuis, vrienden, familie, zomaar iemand tussen hun kapotte of overbodige electronica en kies iets om aan te sturen met je Arduino. Andere opties: flying tiger, action, aldi. Volgende keer (na Berlijn) neem je een ding mee. Zo nodig koop je ook een ULN2003 of iets vergelijkbaars.
+
 # Test
+
+## Definition of Done: voldoende
+
+Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is.
+Doe dit aan de hand van de in de modulewijzer beschreven Lab Report Guide; deze is te downloaden via N@tschool.
+
+## Definition of Done: goed
+
+Reflecteer/beschrijf in je persoonlijk logboek wat volgens jouw de belangrijkste kenmerken zijn van het uitgevoerde gecontroleerde-gedragsexperiment en hoe dit gerelateerd is aan het verkrijgen van betrouwbare kwalitatieve data & Kwantitatieve data. Doe dit aan de hand van de verkregen data; maak dit zichtbaar met een grafiek. Geef tenslotte aan hoe je het uitgevoerde gedragsexperiment kunt/gaat valideren.
+
+Reflecteer/beschrijf in je persoonlijk logboek op de interactie/communicatieve aspect van het geteste product/service en/of beleving. Hoe zeker ben je ervan dat het cognitieve-fenomeen waarop je de interactie hebt gebaseerd en het design (zoals door het team is bedacht en uitgevoerd) op de juiste wijze is gevalideerd en dat de data betrouwbaar genoeg is om te kunnen bewijzen dat het gemeten-gedrag voldoet aan de verwachtingen.
+
+Maak als team een begin met het de verslaglegging van het experiment zoals beschreven in de Lab Report Guide van de modulewijzer; deze is te downloaden via N@tschool. Toon dit aan de docent.
 
 # Analyse
 
+## Definition of Done: voldoende
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+
+Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+## Definition of Done: goed
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+
+Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?
+Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?
+Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?
+Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?
+
 # Ontwerp
+
+## Definition of done: voldoende
+
+Als jullie concept op de markt komt, zal het een onderdeel uitmaken van een ecosysteem van Internet of Things producten. Ga tijdens deze één-na-laatste ontwerpfase (naast het ontwerpen) ook op zoek naar relevante producten in dit ecosysteem.
+
+Als startpunt kun je de periodieke tabel van enchanted objects gebruiken, of de Works with Nest producten.
+
+Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+
+## Definition of done: goed
+
+Leuk dat je weet wat er nu is, maar wat gaat er komen? Hoe zou een huidig IoT product er over een paar jaar -wanneer jullie product op de markt komt- eruit zien? Hoe zullen de fabrikanten reageren op jullie product? Wie zijn partners en wie concurrenten?
+
+Je kunt bijvoorbeeld Google Trends gebruiken om te zien hoe de interesse in zoektermen zoals ubiquitous computing, internet of things, home automation, smart home en smart city zich ontwikkelen. Welke termen dalen en wat zijn de stijgers? Kun je een nieuwe term voorstellen? 
+Laat twee concepten vechten met Google Fight. Bekijk wat Consultants voorspellen in de Gartner Hypecycle 2015. Combineer dit met de ladder of enchantment en de human drives in de periodic table om de eigenschappen van het produt van je toekomstige concurrenten of partners te voorspellen.
+
+Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? Welk nieuws moet je in de gaten gaan houden?

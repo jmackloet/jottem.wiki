@@ -13,8 +13,12 @@ werk je individuele testontwerp uit #18 op, met de tot nu toe opgedane kennis. o
 * per team: een verkenning van de ladder of enchantment, toegepast op jullie ontwerp uitdaging.
 
 
-Augmentation – De wearable verzameld de data en leert hiervan. 
+Augmentation – De wearable verzameld de data en leert hiervan.
+ 
 Personalization – De wearable herkent de emotie van de gebruiker. 
+
 Socialization – De wearable is connected met spotify en andere social media.
-Gamification – sdfsdf
-Storyfication – dsfsdf
+
+Gamification – Er is een leaderboard waar ..
+
+Storyfication – Iedereen krijgt muziek aangepast naar haar/zijn emotie. Het verteld een muziekaalverhaal over de gebruiker. 

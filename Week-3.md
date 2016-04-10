@@ -70,3 +70,15 @@ Je kunt bijvoorbeeld Google Trends gebruiken om te zien hoe de interesse in zoek
 Laat twee concepten vechten met Google Fight. Bekijk wat Consultants voorspellen in de Gartner Hypecycle 2015. Combineer dit met de ladder of enchantment en de human drives in de periodic table om de eigenschappen van het produt van je toekomstige concurrenten of partners te voorspellen.
 
 Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? Welk nieuws moet je in de gaten gaan houden?
+
+**Ladder**
+
+Augmentation – De wearable verzameld de data en leert hiervan.
+
+Personalization – De wearable herkent de emotie van de gebruiker.
+
+Socialization – De wearable is connected met spotify en andere social media.
+
+Gamification – Er is een leaderboard waar ..
+
+Storyfication – Iedereen krijgt muziek aangepast naar haar/zijn emotie. Het verteld een muziekaalverhaal over de gebruiker.

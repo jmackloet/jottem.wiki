@@ -11,6 +11,10 @@ hoe weet je dat je sensor werkt?
 beschrijf de technische eigenschappen van deze sensor
 wat is een alternatief, als je het niet aan de praat krijgt?
 
+> We zijn deze week aan de slag gegaan met een lichtsensor. Wat we wilden testen is of we beweging om konden zetten in muziek. Hiervoor hebben we een stuk code geschreven die de waarde van de lichtsensor nam. en deze vertaalde naar een hoeveelheid Hertz die vervolgens naar een klein speakertje gestuurd werd. Hierdoor zou er dus als er iets dichtbij was minder licht in de sensor terecht komen, waardoor er een lagere toon geproduceerd werd. Wanneer er een lamp op de sensor geschenen werd kwam er een veel hogere toon uit. 
+
+> Wat we nodig hadden om de werking van de sensor te testen was de log die bij het de arduino software zit, waar de metingen van de sensor constant naar doorgestuurd werden. deze metingen hebben we vervolgens vertaald en doorgestuurd naar de output.
+
 ## Definition of done: Goed
 
 Elke student beschrijft hoe de aansturing van één bestaand product kan werken en hoe het nuttig ingezet kan worden bij de test. Baseer de techniek op dit voorbeeld.

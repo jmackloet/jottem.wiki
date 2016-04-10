@@ -10,4 +10,11 @@ werk je individuele testontwerp uit #18 op, met de tot nu toe opgedane kennis. o
 # Definition of Done
 
 * per student: een zeer professioneel testontwerp
-* per team: een verkenning van de ladder of enchantment, toegepast op jullie ontwerpuitdaging.
+* per team: een verkenning van de ladder of enchantment, toegepast op jullie ontwerp uitdaging.
+
+
+Augmentation – De wearable verzameld de data en leert hiervan. 
+Personalization – De wearable herkent de emotie van de gebruiker. 
+Socialization – De wearable is connected met spotify en andere social media.
+Gamification – sdfsdf
+Storyfication – dsfsdf

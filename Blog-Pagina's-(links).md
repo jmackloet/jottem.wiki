@@ -1,5 +1,5 @@
 Marilyn Wijnands - 0882233
-Blog: http://ubi0882233.tumblr.com
+Blog: http://m0882233.blog.com
 
 Jorg Mackloet - 0834282
 Blog: http://jmackloet.nl/blog

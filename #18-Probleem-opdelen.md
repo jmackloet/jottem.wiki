@@ -10,3 +10,14 @@
 * heldere begin- en doelsitatie van het probleem op de teampagina
 * per student: een diagram om van A naar B te komen
 * per student: een omschrijving van een test die bewijst dat je het fout hebt
+
+
+
+Student 1 Marilyn:
+Stroom diagram:
+Beginsituatie: De muziek waar de gebruiker naar wilt luisteren moet handmatig geselecteerd worden. Gevolg: Lang aan het zoeken naar het juiste nummer. Er staat wellicht muziek aan waar de gebruiker eigenlijk geen behoefte aan heeft. 
+
+Oplossing: De gebruiker gebruikt de wearable. Deze meet de gemoedstoestand en de omgeving van de gebruiker. Aan de hand van deze data wordt automatisch de juiste muziek geselecteerd. Doelsituatie: De muziek loopt synchroon aan de stemming van de gebruiker.  
+
+
+Student 2 Yorick:

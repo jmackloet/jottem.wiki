@@ -112,14 +112,27 @@ Dit is een zeer minimale vorm van ons concept. Het geeft echter wel aan dat er i
 
 ## Dag 2
 
+Op elke werkvloer is het belang van communicatie enorm. Succes komt met teamwork en als er niet goed gecommuniceerd wordt tussen de teamleden, ontstaat er frictie en heeft het zo zijn negatieve invloed. Daarnaast worden er producten gemaakt en diensten verleend voor mensen door elk vakgebied. Elke ontwerp keuze die gemaakt wordt heeft te maken met communicatie en interactie. Het is dus voor iedereen handig om te weten.
+
+Het zender-ontvanger model houdt het communiceren van twee partijen in, waarbij je een ontvanger heb die een boodschap heeft voor de ontvanger door middel van een medium. Alles wat bijdraagt aan het verstoren van die boodschap wordt ruis genoemd. Vaak wordt het begrip 'feedback' toegevoegd aan het model. Dit staat voor de reactie van de ontvanger van de boodschap. Actie leidt namelijk naar reactie.
+
+De signaal-ruis verhouding geeft de kwaliteit aan van de boodschap die bloot is gesteld aan ruis. Hiervoor zijn wiskundige formules voor om het SNR te berekenen. SNR (Signal to Noise Ratio) geeft de sterkte van gewenste signaal in verhouding tot het vermogen van de aanwezige ruis. Als je dit vergelijkt met het zender-ontvanger model, gaat het hier dus om de kwaliteit van die boodschap.
+
+Het fenomeen ruis is een belangrijk aspect waar je als CMDer mee te maken hebt. Je ontwerpt producten en diensten voor gebruikers en doelgroepen. Je hebt dus te maken met interactie en communicatie. Wanneer je dus een product of dienst maakt voor iemand moet je dus rekening houden met de ruis die bij de communicatie komt kijken. Als je bijvoorbeeld interactie ontwerpt in een applicatie voor doven mensen, weet je dat je geen geluid kan gebruik in je interactie ontwerp. Dit is dus de ruis waar je rekening mee moet houden.
+
 # Week 5
 
 ## Dag 1
 
+We wilden vandaag de test uitvoeren met de EEG meter, maar deze kon niet geregeld worden door Rob. Hierdoor konden we niet verder met ons concept waar we erg van baalden. We hadden namelijk de alle voorbereidingen getroffen en waren klaar voor het experiment. We hadden ook al kandidaten geregeld voor de test.
+
 ## Dag 2
 
+Bij de les Analyse, vertelde Rob over 'Theory of Mind'. We begonnen met een test over sociale intelligentie. Er werden gezichtsuitdrukkingen laten zien van mensen, waarbij alleen de ogen te zien waren. Er waren dan meerdere antwoorden mogelijk en daar moest je uit kiezen. De test was in het Engels, waardoor ik redelijk vaak een woord moest opzoeken om zeker te zijn van mijn zaak. Ik had een score van 30 op 36, wat bovengemiddeld (26 punten) is. Deze test zal natuurlijk niet helemaal betrouwbaar zijn, maar geeft een kleine indicatie.
+
 # Week 6
-
+Work in Progress
 # Week 7
-
+Work in Progress
 # Week 8
+Work in Progress

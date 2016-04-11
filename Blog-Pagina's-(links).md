@@ -8,4 +8,4 @@ Yorick Dekker
 Blog: http://yorickhr.tumblr.com
 
 Dennis Bellel
-Blog:http://0821035d.blog.com
+Blog: https://github.com/jmackloet/jottem/wiki/Labjournaal-Dennis

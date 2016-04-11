@@ -111,3 +111,12 @@ per student: een zeer professioneel testontwerp
 ## Dag 1
 
 ### Prototype
+We begonnen de week, zoals elke week, weer met de les Prototype. Dit werd gegeven door Eric en stond vooral in teken van de Arduino. In navolging van ons project, waarbij we de handeling van 'stil naar muziek' behandelen, gingen we bekijken wat we met de Arduino kunnen doen. Dit valt vooral onder het rijtje van experimenteren. We wilden input geven aan de Arduino om vervolgens output te krijgen. We wilden daarbij het fenomeen geluid als input of output gebruiken in trend met ons project. Uiteindelijk kregen we het voor elkaar om verschillende geluidsfrequenties te genereren door de intensiteit van het licht te veranderen. [Video](https://www.youtube.com/watch?v=Si7ntyjbe3Y&feature=youtu.be)
+
+Dit is een zeer minimale vorm van ons concept. Het geeft echter wel aan dat er input gegeven kan worden aan de Arduino, waaruit geluid komt. En dat zelfs in verschillende frequenties.
+
+### Testen
+
+## Dag 2
+
+### Analyse

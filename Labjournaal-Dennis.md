@@ -2,26 +2,22 @@
 
 ## Dag 1
 
-### Prototype
 De eerste fase van de dag was Prototype in de loods bij Michiel. We kregen twee auto’s, Q Edisons, met 4 AAA batterijen en een aux-kabeltje. De opdrachten werden uitgelegd via Github. De eerste opdracht hielden een paar vragen in die we moesten beantwoorden over de Q Edison. Vervolgens hebben we een poging gedaan om de Q Edison te programmeren. Via de aux-kabel kon je de Q Edison koppelen aan je laptop om daarna software erop te zetten. Dit werkte in eerste instantie niet, dus probeerden we het op een andere manier. Je kon de Q Edison namelijk ook programmeren door over barcodes heen te laten rijden met een sensor. Eerst probeerde ik het op de scherm van mijn laptop, maar dat pakte het niet. De barcodes zijn vervolgens uitgeprint en dat werkte wel. Nu konden we de Q Edison een lijn laten volgen, binnen een grens laten opereren en twee stuks met elkaar laten ‘battelen’ door de ander buiten de grenzen te duwen.
 
 Ik vond het een vaag begin van het project. Ik snapte nog niet wat de bedoeling was en door mijn gebrek aan kennis op het gebied van programmeren, elektronica en techniek, kwam ik niet snel vooruit. Aan de hand van Jorg konden we de stappen wel doorlopen van het programmeren van de Q Edison. De theoretische vragen waren meer voor Yorick, Marilyn en mij. De functionaliteiten en de ontbrekende functies opzoeken. Ik merk dat ik er nog goed in moet rollen, maar ik heb er alle vertrouwen in dat naarmate het project vordert ik steeds meer aanhaak bij de materie.
 
-### Testen
 De tweede fase van de dag was Testen onder leiding van Rob. Er werd eerst aan ons gevraagd om twee filmpjes te kijken over ‘testing’. De filmpjes gingen over hoe je een gecontroleerde test uitvoert. In het kort begint het met een onderzoeksvraag waar je een hypothese over hebt. Die hypothese test je vervolgens om daar data uit te halen en je conclusies uit trekken. Vervolgens moesten we zelf een test uitvoeren met de Q Edison met behulp van de methodiek uit de theorie. Ons viel het op dat de Q Edison geen oog had voor de zwarte stekkerdoos. We wilden dus gaan testen of dat kwam door de kleur zwart. We hebben het vervolgens getest door de Q Edison te programmeren dat het obstakels moest ontwijken en het laten bewegen richting een object. Het object was in dit geval een plank waar voor we vellen papier plakte met verschillende kleuren. We hebben daarvoor roze, blauw, geel, oranje, groen en zwart voor gebruikt. We lieten de Q Edison elke keer van hetzelfde punt beginnen met dezelfde rijrichting. Bij alle kleuren, behalve zwart, nam de Q Edison een andere richting voor het object. Het stopte een paar centimeter voor het object en veranderde zijn koers naar links. Bij de zwarte kleur reed het frontaal tegen het object en veranderde niet van koers. Dat was de data die we uit de test hebben gehaald met als conclusie dat het infrarood licht de zwarte kleur niet waarneemt, waardoor het geen actie onderneemt om het object te mijden.
 
 De test fase vond ik minder vaag dan de fase daarvoor. Er werd eerst theorie behandeld over hoe je een gefundeerd en gecontroleerde test kan uitvoeren. Vervolgens brachten we dat in de praktijk met de Q Edison. Dit vond ik ook een leuk onderdeel door met fysieke producten een test kon doen, waar je conclusies en inzichten uit kon halen. De test was redelijk simpel, maar een goede manier om bekend te worden van deze manier van onderzoek doen en testen. De praktijk heeft mij geholpen om de theorie daar bij te begrijpen en om het later te kunnen toepassen in andere testen. Het is een uitdaging om de variabelen goed te onderscheiden van elkaar om zo te kunnen zien welke stabiel moesten blijven en welke veranderbaar moesten zijn.
 
 ## Dag 2
 
-### Analyse
 Op de tweede dag begonnen we met Analyse, waar we ook les kregen van Rob. Deze les had een meer theoretische insteek. De lest ging over de menselijke maat en hoe dat staat tegenover een drone. Het voornaamste verschil tussen een mens en een drone is het bewustzijn. Mensen zijn bewust van wat ze doen en waarom ze iets doen. Een drone heeft de sensoren wel voor veel input en output die een mens ook hebben via onze zintuigen, maar hebben daar geen bewustzijn over.
 
 Een drone krijgt input via de sensoren die het bevat en genereert output op basis van de code die ervoor geschreven is (door een mens). Een mens krijgt input via de zintuigen binnen en de hersenen zetten dit om naar een handeling als output. De werking van de hersenen in dit proces wordt beïnvloedt door het bewustzijn en aangeleerd gedrag. Dit is het wezenlijke verschil tussen een mens en een drone op het gebied van perceptie.
 
 Het bewustzijn is een heel interessant en mystiek onderwerp. Het is moeilijk te bevatten hoe 'het bewustzijn' werkt in de hersenen. Dit stukje maakt ons wie we zijn als mens en is daarom ook heel belangrijk als ontwerper zijnde. We maken ontwerpkeuzes op basis van wie we zijn en wat we hebben geleerd over het vakgebied. Deze twee aspecten zijn daarbij direct met elkaar verbonden, het emotionale en rationale.
 
-### Ontwerpen
 In de middag hadden we de les Ontwerpen bij Mio, waar we ons meer bezig gingen houden met het concept. We begonnen met het bedenken van mogelijke overgangen die we wilden gebruiken voor het concept. Ieder student moest met een aantal komen;
 
 * Niet slapen - Wel slapen
@@ -110,32 +106,17 @@ per student: een zeer professioneel testontwerp
 
 ## Dag 1
 
-### Prototype
 We begonnen de week, zoals elke week, weer met de les Prototype. Dit werd gegeven door Eric en stond vooral in teken van de Arduino. In navolging van ons project, waarbij we de handeling van 'stil naar muziek' behandelen, gingen we bekijken wat we met de Arduino kunnen doen. Dit valt vooral onder het rijtje van experimenteren. We wilden input geven aan de Arduino om vervolgens output te krijgen. We wilden daarbij het fenomeen geluid als input of output gebruiken in trend met ons project. Uiteindelijk kregen we het voor elkaar om verschillende geluidsfrequenties te genereren door de intensiteit van het licht te veranderen. [Video](https://www.youtube.com/watch?v=Si7ntyjbe3Y&feature=youtu.be)
 
 Dit is een zeer minimale vorm van ons concept. Het geeft echter wel aan dat er input gegeven kan worden aan de Arduino, waaruit geluid komt. En dat zelfs in verschillende frequenties.
 
-### Testen
-
 ## Dag 2
-
-### Analyse
-
-### Ontwerpen
 
 # Week 5
 
 ## Dag 1
 
-### Prototype
-
-### Testen
-
 ## Dag 2
-
-### Analyse
-
-### Ontwerpen
 
 # Week 6
 

@@ -1,5 +1,7 @@
 # Week 1
+
 ## Dag 1
+
 ### Prototype
 De eerste fase van de dag was Prototype in de loods bij Michiel. We kregen twee auto’s, Q Edisons, met 4 AAA batterijen en een aux-kabeltje. De opdrachten werden uitgelegd via Github. De eerste opdracht hielden een paar vragen in die we moesten beantwoorden over de Q Edison. Vervolgens hebben we een poging gedaan om de Q Edison te programmeren. Via de aux-kabel kon je de Q Edison koppelen aan je laptop om daarna software erop te zetten. Dit werkte in eerste instantie niet, dus probeerden we het op een andere manier. Je kon de Q Edison namelijk ook programmeren door over barcodes heen te laten rijden met een sensor. Eerst probeerde ik het op de scherm van mijn laptop, maar dat pakte het niet. De barcodes zijn vervolgens uitgeprint en dat werkte wel. Nu konden we de Q Edison een lijn laten volgen, binnen een grens laten opereren en twee stuks met elkaar laten ‘battelen’ door de ander buiten de grenzen te duwen.
 
@@ -11,6 +13,59 @@ De tweede fase van de dag was Testen onder leiding van Rob. Er werd eerst aan on
 De test fase vond ik minder vaag dan de fase daarvoor. Er werd eerst theorie behandeld over hoe je een gefundeerd en gecontroleerde test kan uitvoeren. Vervolgens brachten we dat in de praktijk met de Q Edison. Dit vond ik ook een leuk onderdeel door met fysieke producten een test kon doen, waar je conclusies en inzichten uit kon halen. De test was redelijk simpel, maar een goede manier om bekend te worden van deze manier van onderzoek doen en testen. De praktijk heeft mij geholpen om de theorie daar bij te begrijpen en om het later te kunnen toepassen in andere testen. Het is een uitdaging om de variabelen goed te onderscheiden van elkaar om zo te kunnen zien welke stabiel moesten blijven en welke veranderbaar moesten zijn.
 
 ## Dag 2
+
 ### Analyse
-Op de tweede dag begonnen we met Analyse, waar we ook les kregen van Rob. Deze les was meer theoretisch ingedeeld. 
+Op de tweede dag begonnen we met Analyse, waar we ook les kregen van Rob. Deze les had een meer theoretische insteek. De lest ging over de menselijke maat en hoe dat staat tegenover een drone. Het voornaamste verschil tussen een mens en een drone is het bewustzijn. Mensen zijn bewust van wat ze doen en waarom ze iets doen. Een drone heeft de sensoren wel voor veel input en output die een mens ook hebben via onze zintuigen, maar hebben daar geen bewustzijn over.
+
+Een drone krijgt input via de sensoren die het bevat en genereert output op basis van de code die ervoor geschreven is (door een mens). Een mens krijgt input via de zintuigen binnen en de hersenen zetten dit om naar een handeling als output. De werking van de hersenen in dit proces wordt beïnvloedt door het bewustzijn en aangeleerd gedrag. Dit is het wezenlijke verschil tussen een mens en een drone op het gebied van perceptie.
+
+Het bewustzijn is een heel interessant en mystiek onderwerp. Het is moeilijk te bevatten hoe 'het bewustzijn' werkt in de hersenen. Dit stukje maakt ons wie we zijn als mens en is daarom ook heel belangrijk als ontwerper zijnde. We maken ontwerpkeuzes op basis van wie we zijn en wat we hebben geleerd over het vakgebied. Deze twee aspecten zijn daarbij direct met elkaar verbonden, het emotionale en rationale.
+
 ### Ontwerpen
+In de middag hadden we de les Ontwerpen bij Mio, waar we ons meer bezig gingen houden met het concept. We begonnen met het bedenken van mogelijke overgangen die we wilden gebruiken voor het concept. Ieder student moest met een aantal komen;
+
+* Niet slapen - Wel slapen
+* Geen brood belegt - Wel brood belegt
+* Moe zijn - Niet moe zijn
+* Geen werk - Wel werk
+* Geen geld - Wel geld
+* Thuis zijn - Uit zijn
+* Geen eten - Wel eten
+* Geen bier - Wel bier
+* Vieze leefomgeving - Schone leefomgeving
+* Thuis zijn - Op het RDM terrein zijn
+* Geen huiswerk gemaakt - Wel huiswerk gemaakt
+* Nat zijn - Droog zijn
+* Geen kaartje - Wel een kaartje
+* Kwijt raken - Iets hebben
+* Moet poepen - Niet meer poepen
+* Moet plassen - Niet meer plassen
+* Geen kleding - Wel kleding
+* Geen sex - Wel sex
+* Eten niet besteld - Eten wel besteld
+* Reistijden niet weten - Reistijden wel weten
+
+Uit onze lijsten maakten we van een long list een short list. Uit die short list kozen we 1 overgang die we wilden gebruiken voor ons concept om aan te pakken. We kozen voor de overgang 'stil naar muziek'. Voor deze overgang bedachten we weer per teamlid een aantal vragen die we zouden willen stellen aan onze doelgroep;
+
+* Welke genres luister je allemaal?
+* Met welke output luister je muziek?
+* Waar luister je muziek?
+* Bij welke stemmingen heb je behoefte aan muziek?
+* Welke stemmingen kan je bedenken die je mee maakt op een dag?
+* Welke momenten van de dag luister je muziek? (ook in combinatie met genres)
+* Heb je moeite met bepalen welke muziek je wilt luisteren?
+* Met wie luister je muziek bij bepaalde omstandigheden? (in verband met genres?)
+* Wanneer luister jij muziek en welk genre in dat geval?
+* Hoe uit je bepaalde stemmingen? (verschillende stemmingen)
+* Met welk programma luister je muziek?
+* Wat voor invloed heeft muziek op jou? (verschillende genres)
+* Hoe meet je een stemming?
+* Welk muziekgenre past welke stemming?
+
+Ik vond het fijn dat we met deze les ons meer gingen focussen op het concept dat we uiteindelijk zouden gaan ontwikkelen en uitwerken. Hiervoor waren we vooral met de theorie bezig die ons zou helpen bij het concept, echter op een praktische wijze. Het is goed om nu na te denken over de handeling die willen aanpakken. Je moet je afvragen wat je wilt weten en hoe je daar dus achter komt. Ik denk dat we alle vier tevreden zijn over de handeling die we gekozen hebben. We hebben allemaal een grote affiniteit met muziek en dat zal ons zeker helpen om goed bezig te zijn met het project.
+
+# Week 2
+
+## Dag 1
+
+### Prototype

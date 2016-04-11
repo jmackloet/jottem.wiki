@@ -66,6 +66,48 @@ Ik vond het fijn dat we met deze les ons meer gingen focussen op het concept dat
 
 # Week 2
 
+In deze week ben ik als begeleider van 1e jaars mee geweest naar Maastricht. Hierdoor heb ik alle lessen gemist, maar heb ik wel de theorie bestudeerd. Deze zal ik toelichten in dit onderdeel van het labjournaal.
+
+## Dag 1
+
+### Prototype
+Waarom arduino Dennis?
+per sensor:
+* typenummer en fabrikant
+* prijs
+* soort sensor
+* moeilijkheidsgraad in één, twee of drie sterren
+* grenswaarden en nauwkeurigheid
+* mogelijkheden binnen het concept
+
+### Testen
+Ik ben ingeschreven workshop 'laseren'
+
+## Dag 2
+
+### Analyse
+* Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+* Is er een analogie met User Interface Design?
+* Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+* belangrijkheid m.b.t. CMD? B.v.
+* Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+* Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+* Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+* Geldt een dergelijk probleem ook voor onze cognitieve functies?
+* Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+
+Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.
+
+Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?
+
+### Ontwerpen
+* per student: een diagram om van A naar B te komen
+* per student: een omschrijving van een test die bewijst dat je het fout hebt
+
+per student: een zeer professioneel testontwerp
+
+# Week 3
+
 ## Dag 1
 
 ### Prototype

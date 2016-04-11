@@ -120,3 +120,25 @@ Dit is een zeer minimale vorm van ons concept. Het geeft echter wel aan dat er i
 ## Dag 2
 
 ### Analyse
+
+### Ontwerpen
+
+# Week 5
+
+## Dag 1
+
+### Prototype
+
+### Testen
+
+## Dag 2
+
+### Analyse
+
+### Ontwerpen
+
+# Week 6
+
+# Week 7
+
+# Week 8

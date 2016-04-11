@@ -121,7 +121,11 @@ Doelsituatie: Muziek die zich op basis van allerlei data die hij leest over de g
 
 Stroomdiagram: Gebruiker wordt wakker > wearable detecteert beweging en een kleine toename in de hartslag > Er wordt een rustig muziek je gespeeld op een zacht volume. > De gebruiker gaat uit bed en ontbijt maken > de wearable detecteert nog meer beweging en ziet dat er over een uur een afspraak staat in de agenda > de muziek wordt iets opgewekter en en neemt een klein beetje in volume toe. > De gebruiker gaat de deur uit > De wearable neemt veel beweging waar, ziet een verplaatsing in GPS-positie en leest het weer uit > Actieve vrolijke muziek wordt afgespeeld terwijl de gebruiker onderweg is. > Gebruiker komt aan op werk. > Wearable detecteert dit aan de GPS locatie > De muziek wordt wat monotoner en rustiger zodat de gebruiker goed zijn werk kan doen
 
+**Student 4 Dennis:**
 
+Beginsituatie: De gebruiker heeft na een lange tijd al zoveel gehoord en weet ondertussen niet meer wat hij of zij wilt luisteren. Dat zorgt voor keuzestress bij de gebruiker.
+
+Oplossing: De wearable leest de gebruiker en leert hem of haar kennen. De wearable selecteert en speelt muziek af op basis van de gemoedstoestand van de gebruiker. Zo hoeft de gebruiker niet na te denken over wat hij of zij wilt luisteren, want dat voor de gebruiker gedaan.
 
 **Beschrijving van de test: **We willen de mogelijke gebruikers gaan testen door ze te vragen hoe ze zich voelen en daarop muziek laten afspelen uit een door ons samengestelde muziek bibliotheek. We hopen zo te kunnen zien dat de gebruiker het fijn zou vinden als ze nieuwe muziek te horen krijgen die aansluit bij hun gemoedstoestand.
 
